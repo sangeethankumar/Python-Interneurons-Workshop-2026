@@ -1,7 +1,23 @@
-name: xeus-kernel
+name: masters2026-lite
+
 channels:
-  - https://repo.prefix.dev/emscripten-forge-dev
-  - https://repo.prefix.dev/conda-forge
+  - https://prefix.dev/emscripten-forge-4x
+  - https://prefix.dev/conda-forge
+
 dependencies:
   - xeus-python
-  - ipycanvas
+  - numpy
+  - scipy
+  - matplotlib
+  - seaborn
+  - h5py
+  - pynwb
+  - numba
+  - llvmlite
+  - pandas
+  - xarray
+  - tabulate
+  - rich
+  - neo
+  - pip:
+      - pynapple==0.11.4
